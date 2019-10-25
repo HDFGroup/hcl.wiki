@@ -6,7 +6,7 @@ The purpose of the `master` branch is solely to hold tagged releases. Once a `re
 
 ## release
 
-Once the `dev` branch is stable enough for a release, we will create a `release/<major.minor.bugfix>` branch. At that point, only bugfixes will be merged to this branch. Once all issues are resolved, the branch will be merged to `master` and tagged as a release.
+Once the `dev` branch is stable enough for a release, we will create a `release/<major.minor.patch>` branch. At that point, only bugfixes will be merged to this branch. Once all issues are resolved, the branch will be merged to `master` and tagged as a release.
 
 ## dev
 
